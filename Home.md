@@ -3,6 +3,8 @@ Welcome to the openfisca-tunisia-pension wiki!
 
 # Description du calcul des pensions
 
+## Régime des salariés non agricoles (RSNA)
+
 Le calcul de la pension de retraite dans le régime RSNA est le produit du le salaire de référence et du taux de pension.
 
 * Le salaire de référence est La moyenne des salaires actualisés soumis à cotisation que l’assuré a perçus au titre des dix dernières années précédant l’âge d’ouverture du droit à pension. Les salaires pris en compte sont plafonnés à 6 fois le SMIG.
