@@ -24,3 +24,5 @@ Le calcul de la pension de retraite dans le régime RSNA est le produit du le sa
   - [loi n°60-33 du 14 décembre 1960](http://legislation.cres.tn/wwwisis/docs/prive/60-33fr.pdf)
   - [Décret d'application n°74-499 du 27 avril 1974](http://legislation.cres.tn/wwwisis/docs/prive/74-499fr.pdf) voir section 3 en ce qui concerne la pension de veillesse.
 
+* [Dernier barème d'actualisation](http://www.legislation.tn/sites/default/files/news/tf201714094.pdf)
+Arrêté du ministre des affaires sociales du 10 avril 2017, relatif à la fixation du barème d'actualisation des salaires pris en compte dans le calcul des pensions de vieillesse, d'invalidité et de survivants.
