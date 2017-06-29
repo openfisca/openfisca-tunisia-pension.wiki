@@ -19,3 +19,8 @@ Le calcul de la pension de retraite dans le régime RSNA est le produit du le sa
 * La pension maximale est ainsi de 80% du salaire de référence. La pension minimale est de: 
   - 2/3 SMIG si le stage est supérieure ou égal à 10 ans
   - 50% SMIG si le stage est compris entre 5 et 10 ans
+
+* Références législatives:
+  - [loi n°60-33 du 14 décembre 1960](http://legislation.cres.tn/wwwisis/docs/prive/60-33fr.pdf)
+  - [Décret d'application n°74-499 du 27 avril 1974](http://legislation.cres.tn/wwwisis/docs/prive/74-499fr.pdf) voir section 3 en ce qui concerne la pension de veillesse.
+
