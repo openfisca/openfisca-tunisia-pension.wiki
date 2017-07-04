@@ -20,9 +20,11 @@ Le calcul de la pension de retraite dans le régime RSNA est le produit du le sa
   - 2/3 SMIG si le stage est supérieure ou égal à 10 ans
   - 50% SMIG si le stage est compris entre 5 et 10 ans
 
+Le stage désigne la période de cotisation ou la période d'activité déclarée.
+
 * Références législatives:
   - [loi n°60-33 du 14 décembre 1960](http://legislation.cres.tn/wwwisis/docs/prive/60-33fr.pdf)
-  - [Décret d'application n°74-499 du 27 avril 1974](http://legislation.cres.tn/wwwisis/docs/prive/74-499fr.pdf) voir section 3 en ce qui concerne la pension de veillesse.
+  - [Décret d'application n°74-499 du 27 avril 1974](http://legislation.cres.tn/wwwisis/docs/prive/74-499fr.pdf) voir section 3 en ce qui concerne la pension de vieillesse.
 
 * [Dernier barème d'actualisation](http://www.legislation.tn/sites/default/files/news/tf201714094.pdf) .
 l'Arrêté du ministre des affaires sociales du 10 avril 2017, relatif à la fixation du barème d'actualisation des salaires pris en compte dans le calcul des pensions de vieillesse, d'invalidité et de survivants.
