@@ -16,13 +16,13 @@ Le calcul de la pension de retraite dans le régime RSNA est le produit du le sa
   - 2% par an pour les années ultérieures
   - Ne sont prises en compte que les années validées dans la limite de 30 ans sachant qu’un trimestre est dit validé lorsque le salaire déclaré correspondant est supérieur ou égal au 2/3 SMIG en vigueur.
 
-* En dessous de 120 mois de cotisation, une pension proportionnelle est accordée à l'assuré qui justifie de 60 mois de cotisations au minimum. Si la période de cotisation est inférieure à 60 mois l'assuré bénéficie d'un versement unique.
-
-Le montant du versement unique est égal aux retenues effectuées sur la rémunération de l'assuré au titre des cotisations salariales au régime des pensions.
-
 * La pension maximale est ainsi de 80% du salaire de référence. La pension minimale est de: 
   - 2/3 SMIG si le stage est supérieure ou égal à 10 ans
   - 50% SMIG si le stage est compris entre 5 et 10 ans
+
+* En dessous de 120 mois de cotisation, une pension proportionnelle est accordée à l'assuré qui justifie de 60 mois de cotisations au minimum. Si la période de cotisation est inférieure à 60 mois l'assuré bénéficie d'un versement unique.
+
+Le montant du versement unique est égal aux retenues effectuées sur la rémunération de l'assuré au titre des cotisations salariales au régime des pensions.
 
 Le stage désigne la période de cotisation ou la période d'activité déclarée.
 
