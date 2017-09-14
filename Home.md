@@ -29,6 +29,7 @@ Le stage désigne la période de cotisation ou la période d'activité déclaré
 * Références législatives:
   - [loi n°60-33 du 14 décembre 1960](http://legislation.cres.tn/wwwisis/docs/prive/60-33fr.pdf)
   - [Décret d'application n°74-499 du 27 avril 1974](http://legislation.cres.tn/wwwisis/docs/prive/74-499fr.pdf) voir section 3 en ce qui concerne la pension de vieillesse.
+  - [code de la sécurité sociale]( http://www.imacaudit.com/docs/Documentation%20sociale/Tunisie%20-%20Recueil%20de%20textes%20relatifs%20%C3%A0%20la%20Securite%20Sociale.pdf)
 
 * [Dernier barème d'actualisation](http://www.legislation.tn/sites/default/files/news/tf201714094.pdf) .
 l'Arrêté du ministre des affaires sociales du 10 avril 2017, relatif à la fixation du barème d'actualisation des salaires pris en compte dans le calcul des pensions de vieillesse, d'invalidité et de survivants.
